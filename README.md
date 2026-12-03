@@ -1,2 +1,2 @@
 # mindtrackjavascript
-pak ini sumpah python harus masukin credit card aku ndak punya pak
+dikarenakan huggingface yg buat upload ai harus bayar dan render harus masukin kartu dan saya tdk punya kartu kredit, kodenya saya ubah semua jd javascript pak
