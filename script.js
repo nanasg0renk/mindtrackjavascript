@@ -4,15 +4,24 @@ function scale(value, mean, std) {
 
 function predictRisk() {
 
+    const studyHours =
+        parseFloat(document.getElementById("studyHours").value);
+
     const sleepSchedules =
         parseFloat(document.getElementById("sleepSchedules").value);
-
+    
+    const classAttendance =
+        parseFloat(document.getElementById("classAttendance").value);
+    
     const sleepQuality =
         parseFloat(document.getElementById("sleepQuality").value);
-
+    
     const stressLevels =
         parseFloat(document.getElementById("stressLevels").value);
-
+    
+    const socialMedia =
+        parseFloat(document.getElementById("socialMedia").value);
+    
     const clubParticipation =
         parseFloat(document.getElementById("clubParticipation").value);
 
