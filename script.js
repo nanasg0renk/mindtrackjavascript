@@ -116,6 +116,22 @@ function predictRisk() {
 
     }
 
+    let cssClass = "";
+
+    if(prediction.includes("HIGH")){
+        cssClass = "high";
+    }
+    else if(prediction.includes("MODERATE")){
+        cssClass = "moderate";
+    }
+    else{
+        cssClass = "low";
+    }
+    
     document.getElementById("result").innerHTML =
-        `<h2>${prediction}</h2>`;
+    `
+    <div class="result-card ${cssClass}">
+    ${prediction}
+    </div>
+    `;
 }
