@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MINDTRACK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧠 MINDTRACK</h1>
+
+    <p>Student Mental Health Risk Prediction</p>
+
+    <div class="accuracy">
+        Decision Tree Accuracy: <b>98.50%</b>
+    </div>
+
+    <input
+        id="sleepSchedules"
+        type="number"
+        step="0.01"
+        placeholder="Sleep Schedules"
+    >
+
+    <input
+        id="sleepQuality"
+        type="number"
+        step="0.01"
+        placeholder="Sleep Quality"
+    >
+
+    <input
+        id="stressLevels"
+        type="number"
+        step="0.01"
+        placeholder="Stress Levels"
+    >
+
+    <input
+        id="clubParticipation"
+        type="number"
+        step="0.01"
+        placeholder="Club Event Participation"
+    >
+
+    <button onclick="predictRisk()">
+        Predict Mental Health Risk
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
